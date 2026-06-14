@@ -1,5 +1,113 @@
+:root {
+  --background-dark: hsl(246, 100%, 5%);
+
+  --color-foreground: hsl(246, 20%, 60%);
+  --color-highlight: hsl(246, 70%, 90%);
+  --color-accent: hsl(235, 100%, 75%);
+}
+
 * {
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--background-dark);
+  color: var(--color-foreground);
+  padding: 4rem 2rem;
+}
+
+.highlight-text {
+  color: var(--color-highlight);
+}
+
+.x-large-text {
+  font-size: 1.8rem;
+}
+
+.large-text {
+  font-size: 1.5rem;
+}
+
+.medium-text {
+  font-size: 1.25rem;
+}
+
+.regular-text {
+  font-size: 1rem;
+}
+
+.small-text {
+  font-size: 0.9rem;
+}
+
+h1::selection,
+h2::selection,
+h3::selection,
+h4::selection,
+h5::selection,
+h6::selection,
+p::selection {
+  background-color: var(--color-accent);
+  color: var(--background-dark);
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  gap: 2rem;
+}
+
+.title {
+  gap: 0.25rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+.social-link {
+  color: inherit;
+  transition-duration: 200ms;
+}
+
+.social-link:hover {
+  opacity: 0.7;
+}
+
+.nav-container {
+  display: none;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+  gap: 0.5rem;
+}
+
+.nav-link p {
+  color: var(--color-highlight);
+}
+
+.nav-line {
+  height: 1px;
+  width: 0.5rem;
+  background-color: var(--color-highlight);
+  transition-duration: 200ms;
+}
+
+.nav-link:hover .nav-line {
+  width: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .nav-container {
+    display: flex;
+  }
 }
