@@ -154,7 +154,23 @@ main {
   gap: 3rem;
 }
 
+.sticky-header {
+  position: sticky;
+  top: 0;
+  padding: 1rem 0;
+}
+
+.sticky-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: hsla(246, 100%, 5%, 0.8);
+}
+
 .content-title {
+  position: relative;
+  z-index: 1;
+
   color: var(--color-highlight);
   text-transform: uppercase;
 }
@@ -271,8 +287,16 @@ footer {
     width: 135px;
   }
 
+  .sticky-header {
+    display: none;
+  }
+
   main,
   footer {
     margin-right: auto;
+  }
+
+  footer {
+    width: 600px;
   }
 }
