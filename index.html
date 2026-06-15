@@ -20,7 +20,7 @@
     />
   </head>
 
-  <body>
+  <body id="top">
     <header class="flex-column">
       <div class="title flex-column">
         <h1 class="x-large-text highlight-text">John Keneth Diola</h1>
@@ -36,26 +36,44 @@
       </p>
 
       <nav class="nav-container flex-column">
-        <a class="nav-link regular-text" href="">
+        <a class="nav-link regular-text" href="#top">
           <div class="nav-line"></div>
           <p>About</p>
         </a>
-        <a class="nav-link small-text" href="">
+        <a class="nav-link small-text" href="#experience">
           <div class="nav-line"></div>
           <p>Experience</p>
         </a>
-        <a class="nav-link regular-text" href="">
+        <a class="nav-link regular-text" href="#projects">
           <div class="nav-line"></div>
           <p>Projects</p>
         </a>
       </nav>
 
-      <section class="x-large-text">
-        <a class="social-link" href="">
+      <section class="social-links-container x-large-text">
+        <a
+          class="social-link"
+          href="https://github.com/whoisk3ki"
+          target="_blank"
+        >
           <i class="fa-brands fa-square-github"></i>
         </a>
-        <a class="social-link" href="">
+        <a
+          class="social-link"
+          href="https://www.facebook.com/johnkeneth.lamanilaodiola"
+          target="_blank"
+        >
           <i class="fa-brands fa-square-facebook"></i>
+        </a>
+        <a
+          class="social-link"
+          href="mailto:whoisk3ki@gmail.com"
+          target="_blank"
+        >
+          <i class="fa-solid fa-square-envelope"></i>
+        </a>
+        <a class="social-link" href="tel:+639812341572">
+          <i class="fa-solid fa-square-phone"></i>
         </a>
       </section>
     </header>
@@ -67,21 +85,51 @@
         <div class="content flex-column">
           <p class="regular-text">
             Hello my name is John Keneth and I really like
-            <a class="anchor-text" href="">programming</a> and watching
-            <a class="anchor-text" href="">animated series</a>
-            and learning <a class="anchor-text" href="">calisthenics</a>.
+            <a
+              class="anchor-text"
+              href="https://en.wikipedia.org/wiki/Computer_programming"
+              target="_blank"
+              >programming</a
+            >
+            and watching
+            <a
+              class="anchor-text"
+              href="https://en.wikipedia.org/wiki/Animated_series"
+              target="_blank"
+              >animated series</a
+            >
+            and learning
+            <a
+              class="anchor-text"
+              href="https://en.wikipedia.org/wiki/Calisthenics"
+              target="_blank"
+              >calisthenics</a
+            >.
           </p>
           <p class="regular-text">
             Currently I'm second year on Bachelor of Science in Information
             Technology at
-            <a class="anchor-text" href="">Caraga State University</a> with
-            <a class="anchor-text" href="">TES scholarship</a>.
+            <a
+              class="anchor-text"
+              href="https://www.carsu.edu.ph/"
+              target="_blank"
+              >Caraga State University</a
+            >
+            with
+            <a
+              class="anchor-text"
+              href="https://unifast.gov.ph/tes.html"
+              target="_blank"
+              >TES scholarship</a
+            >.
           </p>
           <p class="regular-text">
             I always want to learn about technologies that help me build
             projects that would help real-life problems.
           </p>
         </div>
+
+        <div id="experience"></div>
       </section>
 
       <section class="contents-container flex-column">
@@ -91,7 +139,11 @@
           <h3 class="tenure small-text">2024 - present</h3>
 
           <div class="card-contents flex-column">
-            <a class="anchor-text" href="">
+            <a
+              class="anchor-text"
+              href="https://www.carsu.edu.ph/"
+              target="_blank"
+            >
               <h2 class="regular-text">
                 Information Technology Student - Caraga State Unversity
                 <i class="fa-solid fa-up-right-from-square"></i>
@@ -120,7 +172,11 @@
           <h3 class="tenure small-text">2022 - 2024</h3>
 
           <div class="card-contents flex-column">
-            <a class="anchor-text" href="">
+            <a
+              class="anchor-text"
+              href="https://web.facebook.com/agsurhigh"
+              target="_blank"
+            >
               <h2 class="regular-text">
                 General Academic Strand Senior High Student - Agusan del Sur
                 National High School
@@ -138,6 +194,8 @@
             </div>
           </div>
         </div>
+
+        <div id="projects"></div>
       </section>
 
       <section class="contents-container flex-column">
@@ -147,7 +205,11 @@
           <img class="card-img" src="/public/rmi.png" alt="rmi_img" />
 
           <div class="card-contents flex-column">
-            <a class="anchor-text" href="">
+            <a
+              class="anchor-text"
+              href="https://github.com/whoisk3ki/java-rmi"
+              target="_blank"
+            >
               <h2 class="regular-text">
                 Remote Method Invocation
                 <i class="fa-solid fa-up-right-from-square"></i>
@@ -174,7 +236,11 @@
           />
 
           <div class="card-contents flex-column">
-            <a class="anchor-text" href="">
+            <a
+              class="anchor-text"
+              href="https://www.figma.com/design/tULz1Pm8eH85e4SxgMqUAY/PHISMETS-Prototype?node-id=0-1&t=c2j4Z6QLpeTjamTQ-1"
+              target="_blank"
+            >
               <h2 class="regular-text">
                 PHISMETS Portal Prototype
                 <i class="fa-solid fa-up-right-from-square"></i>
@@ -196,6 +262,30 @@
       </section>
     </main>
 
-    <footer><p>PLACEHOLDERS</p></footer>
+    <footer>
+      <p class="small-text">
+        Coded in
+        <a class="anchor-text" href="https://neovim.io/" target="_blank"
+          >NVIM</a
+        >
+        by yours truley. Built with HTML & CSS and deployed with
+        <a class="anchor-text" href="https://www.netlify.com/" target="_blank"
+          >Netlify</a
+        >. All text is set in the
+        <a
+          class="anchor-text"
+          href="https://fonts.google.com/specimen/Inter"
+          target="_blank"
+          >Inter typeface</a
+        >, icons from
+        <a class="anchor-text" href="https://fontawesome.com/" target="_blank"
+          >font awesome</a
+        >.
+      </p>
+
+      <a class="scroll-to-top large-text" href="#top">
+        <i class="fa-solid fa-angle-up"></i>
+      </a>
+    </footer>
   </body>
 </html>
